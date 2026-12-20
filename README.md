@@ -406,22 +406,22 @@ An empty board on 3×3×3 is:
 
 | Command | Purpose | Section |
 | :------ | :------ | :-----: |
-| `hello` / `hi` | Engine replies with its name, and optionally version and author | [6.1](#61-hello--hi) |
-| `listopt` | Lists options | [6.2](#62-listopt) |
-| `newgame` | Starts a new game silently | [6.3](#63-newgame) |
-| `about` | Gives extra information about the engine | [6.4](#64-about) |
-| `getopt` | Gets the value of a specific option | [6.5](#65-getopt) |
-| `conf` | Edits the value of an option | [6.6](#66-conf) |
-| `startplay` | Begins the play | [6.7](#67-startplay) |
-| `srch` | Searches the position | [6.8](#68-srch) |
-| `halt` | Terminates the search | [6.9](#69-halt) |
-| `undo` | Removes the last move from the current position | [6.10](#610-undo) |
-| `draw` | Offers a draw to the engine | [6.11](#611-draw) |
-| `show` | Shows the board state in ASCII along with UTTTN and hash key | [6.12](#612-show) |
-| `eval` | Shows the evaluation of the board | [6.13](#613-eval) |
-| `bench` | Runs a benchmark | [6.14](#614-bench) |
-| `resign` | Resigns the game | [6.15](#615-resign) |
-| `bye` / `quit` / `exit` | The engine exits | [6.16](#616-bye--quit--exit) |
+| `hello` / `hi` | Engine replies with its name, and optionally version and author | [5.1](#51-hello--hi) |
+| `listopt` | Lists options | [5.2](#52-listopt) |
+| `newgame` | Starts a new game silently | [5.3](#53-newgame) |
+| `about` | Gives extra information about the engine | [5.4](#54-about) |
+| `getopt` | Gets the value of a specific option | [5.5](#55-getopt) |
+| `conf` | Edits the value of an option | [5.6](#56-conf) |
+| `startplay` | Begins the play | [5.7](#57-startplay) |
+| `srch` | Searches the position | [5.8](#58-srch) |
+| `halt` | Terminates the search | [5.9](#59-halt) |
+| `undo` | Removes the last move from the current position | [5.10](#510-undo) |
+| `draw` | Offers a draw to the engine | [5.11](#511-draw) |
+| `show` | Shows the board state in ASCII along with UTTTN and hash key | [5.12](#512-show) |
+| `eval` | Shows the evaluation of the board | [5.13](#513-eval) |
+| `bench` | Runs a benchmark | [5.14](#514-bench) |
+| `resign` | Resigns the game | [5.15](#515-resign) |
+| `bye` / `quit` / `exit` | The engine exits | [5.16](#516-bye--quit--exit) |
 
 ### 4.2 Error Summary
 
@@ -737,7 +737,7 @@ Three forms:
 
 ### 5.9 `halt`
 
-`halt` terminates the search, and the engine replies with `best` (see [6.8.3](#683-output-fields)). It is ignored if no search is running.
+`halt` terminates the search, and the engine replies with `best` (see [5.8.3](#583-output-fields)). It is ignored if no search is running.
 
 ### 5.10 `undo`
 
